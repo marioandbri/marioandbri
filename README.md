@@ -2,15 +2,18 @@
 
 Senior Full-Stack Engineer based in Santiago, Chile.
 
-I build web and mobile applications at Asimov Consultores. My background spans IT operations, software development, and cloud infrastructure.
-
-Over the past few years, I've worked on public-sector platforms, design systems, data visualization tools, and mobile applications.
-
-Lately, I've been spending most of my personal engineering time on a question:
-
-**How do we make AI coding agents better at working within existing engineering teams and codebases?**
+I build web and mobile applications and the tools engineers use to ship and maintain them. My background is in IT operations, and I'm particularly interested in how systems recover from failures.
 
 ## What I'm building
+
+### AI software factories
+
+I'm leading the design and implementation of two AI software factories built on a shared architecture. One is for engineering teams maintaining software across repositories. The other is for building and operating new products.
+
+Here are two problems I work on.
+
+- **Reviewing agent-generated changes.** Agents prepare and test changes in isolation. I tie approvals to the exact revision a person reviewed, so further edits require a fresh review.
+- **Recovering from interruptions.** A worker can finish an action and crash before reporting success. I use durable state and idempotent operations so the workflow can resume without applying the same change twice.
 
 ### [mstack](https://github.com/marioandbri/mstack)
 
